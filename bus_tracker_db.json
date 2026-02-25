@@ -1,0 +1,128 @@
+{
+  "buses": [
+    {
+      "id": "1",
+      "busNumber": "BUS-101",
+      "driverName": "John Doe",
+      "routeStart": "Campus Main",
+      "routeEnd": "Downtown Station",
+      "currentStop": "Library Corner",
+      "lastPassedStop": "Engineering Dept",
+      "status": "Running",
+      "lastUpdated": "2026-02-24T16:59:34.352Z",
+      "stops": [
+        {
+          "id": "s1",
+          "name": "Campus Main",
+          "order": 1
+        },
+        {
+          "id": "s2",
+          "name": "Engineering Dept",
+          "order": 2
+        },
+        {
+          "id": "s3",
+          "name": "Library Corner",
+          "order": 3
+        },
+        {
+          "id": "s4",
+          "name": "Downtown Station",
+          "order": 4
+        }
+      ]
+    },
+    {
+      "busNumber": "1002",
+      "driverName": "dhinakar",
+      "routeStart": "salem",
+      "routeEnd": "erode",
+      "currentStop": "Depot",
+      "lastPassedStop": "N/A",
+      "status": "Running",
+      "stops": [],
+      "id": "bus-1771952536033-7ufizt8",
+      "lastUpdated": "2026-02-24T17:02:16.033Z"
+    },
+    {
+      "busNumber": "1001",
+      "driverName": "arjun",
+      "routeStart": "trippur",
+      "routeEnd": "coimbatore",
+      "currentStop": "Karam",
+      "lastPassedStop": "Tnp",
+      "status": "Running",
+      "stops": [
+        {
+          "id": "stop-1771983043083-6tbyyw3",
+          "name": "Met",
+          "order": 1
+        },
+        {
+          "id": "stop-1771983049951-flb2n0a",
+          "name": "Pnp",
+          "order": 2
+        },
+        {
+          "id": "stop-1771983052890-4yf51ld",
+          "name": "Tnp",
+          "order": 3
+        },
+        {
+          "id": "stop-1771983057772-b57u7c8",
+          "name": "Karam",
+          "order": 4
+        },
+        {
+          "id": "stop-1771983071095-u7rxey7",
+          "name": "Gopi",
+          "order": 5
+        },
+        {
+          "id": "stop-1771983078187-t6okvqh",
+          "name": "Gandhipuram ",
+          "order": 6
+        }
+      ],
+      "id": "bus-1771952552474-vpgf4wi",
+      "lastUpdated": "2026-02-25T01:31:35.634Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "u1",
+      "name": "MANOJ",
+      "role": "ADMIN",
+      "joinedAt": "2026-02-24T16:59:34.354Z"
+    },
+    {
+      "id": "u2",
+      "name": "John Doe",
+      "role": "DRIVER",
+      "joinedAt": "2026-02-24T16:59:34.354Z"
+    },
+    {
+      "name": "arjun",
+      "role": "DRIVER",
+      "id": "user-1771952509409-u3806b1",
+      "joinedAt": "2026-02-24T17:01:49.409Z"
+    },
+    {
+      "name": "dhinakar",
+      "role": "DRIVER",
+      "id": "user-1771952517044-9x2ph3c",
+      "joinedAt": "2026-02-24T17:01:57.044Z"
+    },
+    {
+      "name": "Harish",
+      "role": "STUDENT",
+      "id": "user-1771982988007-wushpwn",
+      "joinedAt": "2026-02-25T01:29:48.007Z"
+    }
+  ],
+  "adminCredentials": {
+    "name": "MANOJ",
+    "password": "1234"
+  }
+}

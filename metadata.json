@@ -1,0 +1,5 @@
+{
+  "name": "OpenAccess Bus Tracker",
+  "description": "An academic demonstration of a role-based bus tracking system without authentication. Features Admin, Driver, and Student portals with simulated real-time status updates.",
+  "requestFramePermissions": []
+}
